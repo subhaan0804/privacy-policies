@@ -5,7 +5,7 @@ Public static site hosting privacy policies for apps published by Subhaan Shaikh
 ## Live URLs
 
 - Index: https://subhaan0804.github.io/privacy-policies/
-- Sakinah (`com.pecularity.tasbeeh`): https://subhaan0804.github.io/privacy-policies/sakinah/
+- Sakinah (`com.subhaan.sakinah`): https://subhaan0804.github.io/privacy-policies/sakinah/
 
 ## Adding a New App
 
