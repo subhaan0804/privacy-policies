@@ -3,12 +3,14 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Privacy Policies — Subhaan Shaikh</title>
+  <title>Privacy Policies - Subhaan Shaikh</title>
+  <link rel="icon" type="image/svg+xml" href="./sakinah/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="./sakinah/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="./sakinah/apple-touch-icon.png" />
   <style>
     :root {
       color-scheme: light dark;
       --bg: #f5fbf7;
-      --surface: #ffffff;
       --text: #171d1b;
       --muted: #4b635a;
       --accent: #006b55;
@@ -17,7 +19,6 @@
     @media (prefers-color-scheme: dark) {
       :root {
         --bg: #0b0e0d;
-        --surface: #141a18;
         --text: #e3e8e5;
         --muted: #a6b4ad;
         --accent: #86d6bc;
@@ -39,7 +40,7 @@
     }
     h1 {
       margin: 0 0 0.25rem;
-      font-size: clamp(1.45rem, 3.2vw, 1.9rem);
+      font-size: clamp(1.4rem, 3.2vw, 1.85rem);
       line-height: 1.25;
     }
     .meta {
@@ -51,15 +52,21 @@
       list-style: none;
       padding: 0;
       margin: 0;
-      display: grid;
-      gap: 0.5rem;
     }
     li a {
-      display: block;
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
       padding: 0.85rem 0;
       border-bottom: 1px solid var(--border);
       text-decoration: none;
       color: var(--text);
+    }
+    li a img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      flex-shrink: 0;
     }
     li a:hover .app {
       text-decoration: underline;
@@ -75,7 +82,7 @@
     }
     footer {
       margin-top: 2rem;
-      font-size: 0.9rem;
+      font-size: 0.92rem;
       color: var(--muted);
     }
     footer a {
@@ -92,17 +99,20 @@
 <body>
   <main>
     <h1>Privacy Policies</h1>
-    <p class="meta">Public privacy policy pages for apps published by Subhaan Shaikh.</p>
+    <p class="meta">Apps by Subhaan Shaikh</p>
     <ul>
       <li>
         <a href="./sakinah/">
-          <span class="app">Sakinah — Tasbeeh &amp; Dhikr</span>
-          <span class="pkg">com.pecularity.tasbeeh</span>
+          <img src="./sakinah/favicon.svg" alt="Sakinah icon" width="32" height="32" />
+          <span>
+            <span class="app">Sakinah</span>
+            <span class="pkg">com.pecularity.tasbeeh</span>
+          </span>
         </a>
       </li>
     </ul>
     <footer>
-      Questions or feedback: <a href="mailto:subhaan0804@gmail.com">subhaan0804@gmail.com</a>
+      Contact: <a href="mailto:subhaan0804@gmail.com">subhaan0804@gmail.com</a>
     </footer>
   </main>
 </body>
